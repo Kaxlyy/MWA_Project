@@ -1,0 +1,59 @@
+﻿{"frames": {
+
+"CachedBmp_1":
+{
+	"frame": {"x":1170,"y":487,"w":484,"h":252},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":484,"h":252},
+	"sourceSize": {"w":484,"h":252}
+},
+"CachedBmp_2":
+{
+	"frame": {"x":1636,"y":741,"w":398,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":398,"h":161},
+	"sourceSize": {"w":398,"h":161}
+},
+"CachedBmp_3":
+{
+	"frame": {"x":1170,"y":0,"w":708,"h":485},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":708,"h":485},
+	"sourceSize": {"w":708,"h":485}
+},
+"CachedBmp_4":
+{
+	"frame": {"x":1170,"y":741,"w":464,"h":255},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":464,"h":255},
+	"sourceSize": {"w":464,"h":255}
+},
+"CachedBmp_5":
+{
+	"frame": {"x":0,"y":786,"w":441,"h":179},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":441,"h":179},
+	"sourceSize": {"w":441,"h":179}
+},
+"image1":
+{
+	"frame": {"x":0,"y":0,"w":1168,"h":784},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1168,"h":784},
+	"sourceSize": {"w":1168,"h":784}
+}},
+"meta": {
+	"app": "Adobe Animate",
+	"version": "24.0.0.305",
+	"image": "Aryz_S4_3_atlas_2.png",
+	"format": "undefined",
+	"size": {"w":2048,"h":1024},
+	"scale": "1"
+}
+}
